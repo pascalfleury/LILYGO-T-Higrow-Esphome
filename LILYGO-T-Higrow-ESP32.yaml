@@ -114,14 +114,14 @@ sensor:
     update_interval: ${update_interval}
 
 packages:
-  bluetooth: !include common/bluetooth.yaml
-  dht: !include common/dht.yaml
-  plantsensors: !include common/plantsensors.yaml
   text_sensors: !include common/text_sensors.yaml
+  # dht: !include common/dht.yaml
+  plantsensors: !include common/plantsensors.yaml
   # Watering is opt-in, with a safe disabled-on-boot switch:
   # waterpump: !include common/waterpump.yaml
+  bluetooth: !include common/bluetooth.yaml
   # For battery use: enable both packages, set update_interval to 10s,
   # and remove Bluetooth (details in README). Battery runtime varies by setup.
-  # bme280: !include common/bme280.yaml
-  # deepsleep: !include common/deepsleep.yaml
-  # battery: !include common/battery.yaml
+  bme280: !include common/bme280.yaml
+  deepsleep: !include common/deepsleep.yaml
+  battery: !include common/battery.yaml
