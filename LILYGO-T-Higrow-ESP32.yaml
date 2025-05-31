@@ -7,11 +7,12 @@ substitutions:
   project_version: "1.7.0"
   update_interval: 10s # deepsleep is on: sensors must refresh within the wake window
   loglevel: INFO
-  moisture_min: "2.82"
-  moisture_max: "1.39"
+  # Calibration data
+  moisture_min: "2.889"
+  moisture_max: "1.407"
   conductivity_min: "0.075"
-  conductivity_max: "0.25"
-  temperature_offset: "-3.0"
+  conductivity_max: "1.076"
+  temperature_offset: "0" # 32.5 -> 21.1 (-11.4)
   # Battery sleep profile (enable battery + deepsleep packages below).
   # This is a fail-safe awake limit; the sleep script normally sleeps sooner.
   run_duration: 90s
