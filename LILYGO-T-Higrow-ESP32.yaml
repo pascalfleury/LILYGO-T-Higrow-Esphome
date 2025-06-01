@@ -11,6 +11,7 @@ substitutions:
   moisture_max: "1.39"
   conductivity_min: "0.075"
   conductivity_max: "0.25"
+  temperature_offset: "-3.0"
   # Battery sleep profile (enable battery + deepsleep packages below).
   # This is a fail-safe awake limit; the sleep script normally sleeps sooner.
   run_duration: 90s
