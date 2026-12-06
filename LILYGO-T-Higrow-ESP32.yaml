@@ -5,7 +5,7 @@ substitutions:
   friendly_name: "Plant Sensor"
   device_description: "Make Plants Happy Again!"
   project_version: "1.7.0"
-  update_interval: 30min # Set this to e.g. 1min when calibrating
+  update_interval: 10s # deepsleep is on: sensors must refresh within the wake window
   loglevel: INFO
   moisture_min: "2.82"
   moisture_max: "1.39"
