@@ -120,7 +120,7 @@ packages:
   plantsensors: !include common/plantsensors.yaml
   # Watering is opt-in, with a safe disabled-on-boot switch:
   # waterpump: !include common/waterpump.yaml
-  bluetooth: !include common/bluetooth.yaml
+  # bluetooth: !include common/bluetooth.yaml
   # For battery use: enable both packages, set update_interval to 10s,
   # and remove Bluetooth (details in README). Battery runtime varies by setup.
   bme280: !include common/bme280.yaml
